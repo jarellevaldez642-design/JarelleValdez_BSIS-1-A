@@ -1,0 +1,52 @@
+#include <iostream>
+
+ using namespace std;
+
+ int main() {
+
+string employee;
+
+double basic, allowance, overtime, deductions;
+
+cout << "Employee Name: ";
+
+cin >> employee;
+
+cout << "Basic Salary: ";
+
+cin >> basic;
+
+cout << "Allowances: ";
+
+cin >> allowance;
+
+cout << "Overtime Payment:";
+
+cin >> overtime;
+
+cout << "Total Deductions:";
+
+cin >> deductions;
+
+double gross = basic + allowance + overtime;
+
+double net = gross - deductions;
+
+cout << "\n       SALARY STATEMENT       \n";
+
+cout << "\nEmployee: " << employee << endl;
+
+cout << "Basic salary: " << basic << endl;
+
+cout << "Allowances: " << allowance << endl;
+
+cout << "Overtime: " << overtime << endl;
+
+cout << "Gross salary: " << gross << endl;
+
+cout << "Deductions: " << deductions << endl;
+
+cout << "\nNet salary: " << net << endl;
+
+return 0;
+}
